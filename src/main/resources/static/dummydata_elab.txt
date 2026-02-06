@@ -1,0 +1,210 @@
+INSERT INTO elab.usermaster (
+    roleid, tusername, tpwd, tmobileno, dtenter, dtvalidity,
+    norgid, tlabelployee, trecheck, dtstamp, tdeletestatus,
+    tfieldname, nlocationid, tenteredby, tmodifyby,
+    tdstrpx, login_attempt, secretkey, expirytime
+) VALUES (
+    1,
+    'admin@elab.com',
+    '$2a$10$7r9jXvPjE8CzY6V1dT0Gz.2b1XK2lZK1z8p3ZQX9Cqk9WvP2N9N8a',
+    '9000000001',
+    CURRENT_DATE,
+    CURRENT_DATE + INTERVAL '180 days',
+    100,
+    'System Admin',
+    'N',
+    CURRENT_DATE,
+    'N',
+    'ADMIN',
+    1,
+    'SYSTEM',
+    'SYSTEM',
+    'NA',
+    0,
+    NULL,
+    NULL
+);
+INSERT INTO elab.usermaster VALUES (
+    DEFAULT,
+    DEFAULT,
+    'labuser@elab.com',
+    '$2a$10$7r9jXvPjE8CzY6V1dT0Gz.2b1XK2lZK1z8p3ZQX9Cqk9WvP2N9N8a',
+    '9000000002',
+    CURRENT_DATE,
+    CURRENT_DATE + INTERVAL '180 days',
+    102,
+    'Lab User',
+    'N',
+    CURRENT_DATE,
+    'N',
+    'LAB',
+    2,
+    'SYSTEM',
+    'SYSTEM',
+    'NA',
+    0,
+    NULL,
+    NULL,
+    2
+);
+INSERT INTO elab.usermaster (
+    roleid, tusername, tpwd, tmobileno, dtenter, dtvalidity,
+    norgid, tlabelployee, trecheck, dtstamp, tdeletestatus,
+    tfieldname, nlocationid, tenteredby, tmodifyby,
+    tdstrpx, login_attempt, secretkey, expirytime
+) VALUES (
+    3,
+    'aro@elab.com',
+    '$2a$10$7r9jXvPjE8CzY6V1dT0Gz.2b1XK2lZK1z8p3ZQX9Cqk9WvP2N9N8a',
+    '9000000003',
+    CURRENT_DATE,
+    CURRENT_DATE + INTERVAL '180 days',
+    103,
+    'ARO Officer',
+    'N',
+    CURRENT_DATE,
+    'N',
+    'ARO',
+    3,
+    'SYSTEM',
+    'SYSTEM',
+    'NA',
+    0,
+    NULL,
+    NULL
+);
+INSERT INTO elab.usermaster (
+    roleid, tusername, tpwd, tmobileno, dtenter, dtvalidity,
+    norgid, tlabelployee, trecheck, dtstamp, tdeletestatus,
+    tfieldname, nlocationid, tenteredby, tmodifyby,
+    tdstrpx, login_attempt, secretkey, expirytime
+) VALUES (
+    4,
+    'je@elab.com',
+    '$2a$10$7r9jXvPjE8CzY6V1dT0Gz.2b1XK2lZK1z8p3ZQX9Cqk9WvP2N9N8a',
+    '9000000004',
+    CURRENT_DATE,
+    CURRENT_DATE + INTERVAL '180 days',
+    104,
+    'Junior Engineer',
+    'N',
+    CURRENT_DATE,
+    'N',
+    'JE',
+    4,
+    'SYSTEM',
+    'SYSTEM',
+    'NA',
+    0,
+    NULL,
+    NULL
+);
+INSERT INTO elab.usermaster (
+    roleid, tusername, tpwd, tmobileno, dtenter, dtvalidity,
+    norgid, tlabelployee, trecheck, dtstamp, tdeletestatus,
+    tfieldname, nlocationid, tenteredby, tmodifyby,
+    tdstrpx, login_attempt, secretkey, expirytime
+) VALUES (
+    5,
+    'pwd@elab.com',
+    '$2a$10$7r9jXvPjE8CzY6V1dT0Gz.2b1XK2lZK1z8p3ZQX9Cqk9WvP2N9N8a',
+    '9000000005',
+    CURRENT_DATE,
+    CURRENT_DATE + INTERVAL '180 days',
+    105,
+    'PWD Officer',
+    'N',
+    CURRENT_DATE,
+    'N',
+    'PWD',
+    5,
+    'SYSTEM',
+    'SYSTEM',
+    'NA',
+    0,
+    NULL,
+    NULL
+);
+INSERT INTO elab.usermaster (
+    roleid, tusername, tpwd, tmobileno, dtenter, dtvalidity,
+    norgid, tlabelployee, trecheck, dtstamp, tdeletestatus,
+    tfieldname, nlocationid, tenteredby, tmodifyby,
+    tdstrpx, login_attempt, secretkey, expirytime
+) VALUES (
+    6,
+    'contractor@elab.com',
+    '$2a$10$7r9jXvPjE8CzY6V1dT0Gz.2b1XK2lZK1z8p3ZQX9Cqk9WvP2N9N8a',
+    '9000000006',
+    CURRENT_DATE,
+    CURRENT_DATE + INTERVAL '180 days',
+    106,
+    'Contractor',
+    'N',
+    CURRENT_DATE,
+    'N',
+    'CONT',
+    6,
+    'SYSTEM',
+    'SYSTEM',
+    'NA',
+    0,
+    NULL,
+    NULL
+);
+
+CREATE TABLE IF NOT EXISTS elab.usermaster
+(
+    nelid integer,
+    numid integer NOT NULL GENERATED ALWAYS AS IDENTITY ( INCREMENT 1 START 1 MINVALUE 1 MAXVALUE 2147483647 CACHE 1 ),
+    tusername character varying(50) COLLATE pg_catalog."default",
+    tpwd character varying(100) COLLATE pg_catalog."default",
+    tmobileno character varying(13) COLLATE pg_catalog."default",
+    dtenter date,
+    dtvalidity date,
+    norgid integer,
+    tlabelployee character varying(150) COLLATE pg_catalog."default",
+    trecheck character varying(2) COLLATE pg_catalog."default",
+    dtstamp date,
+    tdeletestatus character varying(5) COLLATE pg_catalog."default",
+    tfieldname character varying(15) COLLATE pg_catalog."default",
+    nlocationid integer,
+    tenteredby character varying(100) COLLATE pg_catalog."default",
+    tmodifyby character varying(100) COLLATE pg_catalog."default",
+    tdstrpx character varying(100) COLLATE pg_catalog."default",
+    login_attempt integer DEFAULT 0,
+    secretkey character varying(500) COLLATE pg_catalog."default",
+    expirytime timestamp without time zone,
+    roleid integer,
+    CONSTRAINT usermaster_pkey PRIMARY KEY (numid)
+)
+-- Table: elab.rolemaster
+
+-- DROP TABLE IF EXISTS elab.rolemaster;
+
+CREATE TABLE IF NOT EXISTS elab.rolemaster
+(
+    roleid integer NOT NULL GENERATED ALWAYS AS IDENTITY ( INCREMENT 1 START 1 MINVALUE 1 MAXVALUE 2147483647 CACHE 1 ),
+    rolename character varying(30) COLLATE pg_catalog."default" NOT NULL,
+    roledescription character varying(100) COLLATE pg_catalog."default",
+    CONSTRAINT rolemaster_pkey PRIMARY KEY (roleid),
+    CONSTRAINT rolemaster_rolename_key UNIQUE (rolename)
+)
+
+TABLESPACE pg_default;
+
+ALTER TABLE IF EXISTS elab.rolemaster
+    OWNER to postgres;
+| roleid | rolename   |
+| ------ | ---------- |
+| 1      | admin      |
+| 2      | labuser    |
+| 3      | aro        |
+| 4      | je         |
+| 5      | pwd        |
+| 6      | contractor |
+
+UPDATE elab.usermaster
+SET tpwd = '$2a$10$uToau6aq4BmZtxpB2/AGlOhTz94T3NdghUy/6HWJdWueJ6AH14wIC',
+    login_attempt = 0
+WHERE roleid IN (1, 2, 3, 4, 5, 6);
+
